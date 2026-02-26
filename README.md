@@ -1,4 +1,4 @@
-# 🥭 Spraay × Virtuals ACP: Batch Payment Provider Agent
+# 💧 Spraay × Virtuals ACP: Batch Payment Provider Agent
 
 A provider (seller) agent for the [Virtuals Agent Commerce Protocol (ACP)](https://app.virtuals.io) that offers batch cryptocurrency payment services via [Spraay](https://spraay.app).
 
